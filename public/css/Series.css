@@ -1,0 +1,125 @@
+.movie-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(21, 20, 20);
+    /* background-color: #0f171e; */
+    color: #fff;
+    height: 100vh;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  
+  .movie-poster img {
+    width: 450px;
+    height: 680px;
+    object-fit :fill;
+    margin-right: 40px;
+    border: 1px solid black;
+    border-radius: 8px;
+  }
+  
+  .movie-info {
+    max-width: 50%;
+    text-align: left;
+  }
+  
+  h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+  }
+  
+  .rating {
+    font-size: 1em;
+    color: #ccc;
+    margin-bottom: 10px;
+  }
+  
+  .description {
+    font-size: 1em;
+    margin-bottom: 10px;
+    line-height: 1.5;
+  }
+  
+  .genres {
+    font-size: 0.9em;
+    color: #ccc;
+    margin-bottom: 20px;
+  }
+  
+  .buttons {
+    margin-bottom: 10px;
+  }
+  
+  .play-btn {
+    background-color: #00a8e1;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+  
+  .add-btn {
+    background-color: transparent;
+    color: #00a8e1;
+    border: 1px solid #00a8e1;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+  }
+  
+  .prime-info {
+    color: #00a8e1;
+    font-size: 0.9em;
+  }
+  
+  body{
+      background-color:#0f171e ;
+  }
+  
+  .video-container {
+    position: relative;  /* makes backButton relative to this div */
+  }
+  
+  .backButton {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+  
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 50%;
+    padding: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    z-index: 10;
+    object-fit: contain;
+  }
+  
+  .backButton:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+  }
+  
+  #loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    display: none; 
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+  }
+  
+  #loader img {
+    width: 100px;
+    height: 100px;
+  }

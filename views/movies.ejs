@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies</title>
+    <link rel="stylesheet" href="/css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+  <%- include('./partials/nav') %>
+        <br>
+
+        <!-- English Movies Carousel -->
+        <section class="carousel-section">
+          <h2>English</h2>
+          <div class="carousel-wrapper">
+            <button class="control-btn go-left" onclick="slideCarousel('english-slider', -1)">❮</button>
+            <div class="film-strip" id="english-slider">
+              <div class="film-box"><a href="/url/fractured"><img src="content/Movies/English/fractured.png" loading="lazy" alt="fractured" /></a></div>
+              <div class="film-box"><a href="/url/avatar2"><img src="content/Movies/English/avatar.png" loading="lazy" alt="avatar" /></a></div>
+              <div class="film-box"><a href="/url/evildead"><img src="content/Movies/English/Evildead.png" loading="lazy" alt="Evildead" /></a></div>
+              <div class="film-box"><a href="/url/ford"><img src="content/Movies/English/Ford.png" loading="lazy" alt="ford v ferrari" /></a></div>
+              <div class="film-box"><a href="/url/gladiator"><img src="content/Movies/English/Gladiator.png" loading="lazy" alt="Gladiator" /></a></div>
+              <div class="film-box"><a href="/url/logan"><img src="content/Movies/English/Logan.png" loading="lazy" alt="Logan" /></a></div>
+              <div class="film-box"><a href="/url/madmax"><img src="content/Movies/English/Madmax.png" loading="lazy" alt="Madmax" /></a></div>
+              <div class="film-box"><a href="/url/prisoners"><img src="content/Movies/English/prisoners.png" loading="lazy" alt="prisoners" /></a></div>
+              <div class="film-box"><a href="/url/thedeparted"><img src="content/Movies/English/Thedeparted.png" loading="lazy" alt="The departed" /></a></div>
+              <div class="film-box"><a href="/url/godfather"><img src="content/Movies/English/Godfather.png" loading="lazy" alt="Godfather" /></a></div>
+              <div class="film-box"><a href="/url/prestige"><img src="content/Movies/English/Theprestige.png" loading="lazy" alt="The prestige" /></a></div>
+              <div class="film-box"><a href="/url/shawshank"><img src="content/Movies/English/Theshawshank.png" loading="lazy" alt="The shawshank redemption" /></a></div>
+              <div class="film-box"><a href="/url/lifeofpi"><img src="content/Movies/English/lifeofpi.png" loading="lazy" alt="lifeofpi" /></a></div>
+              <div class="film-box"><a href="/url/parasite"><img src="content/Movies/English/Parasite.png" loading="lazy" alt="Parasite" /></a></div>
+            </div>
+            <button class="control-btn go-right" onclick="slideCarousel('english-slider', 1)">❯</button>
+          </div>
+        </section>
+
+        <!-- Hindi Movies Carousel -->
+        <section class="carousel-section">
+          <h2>Hindi</h2>
+          <div class="carousel-wrapper">
+            <button class="control-btn go-left" onclick="slideCarousel('hindi-slider', -1)">❮</button>
+            <div class="film-strip" id="hindi-slider">
+              <div class="film-box"><a href="/url/3idiots"><img src="content/Movies/Hindi/3idiots.png" loading="lazy" alt="3 idiots" /></a></div>
+              <div class="film-box"><a href="/url/12"><img src="content/Movies/Hindi/12.png" loading="lazy" alt="12th fail" /></a></div>
+              <div class="film-box"><a href="/url/animal"><img src="content/Movies/Hindi/Animal.png" loading="lazy" alt="animal" /></a></div>
+              <div class="film-box"><a href="/url/bajrangi"><img src="content/Movies/Hindi/bajrangi.png" loading="lazy" alt="bajrangi bhaijaan" /></a></div>
+              <div class="film-box"><a href="/url/bhag"><img src="content/Movies/Hindi/bhag.png" loading="lazy" alt="bhaag milkha bhaag" /></a></div>
+              <div class="film-box"><a href="/url/bhool"><img src="content/Movies/Hindi/bhool.png" loading="lazy" alt="bhool bhulaiyan" /></a></div>
+              <div class="film-box"><a href="/url/dangal"><img src="content/Movies/Hindi/Dangal.png" loading="lazy" alt="dangal" /></a></div>
+              <div class="film-box"><a href="/url/pk"><img src="content/Movies/Hindi/pk.png" loading="lazy" alt="pk" /></a></div>
+              <div class="film-box"><a href="/url/sultan"><img src="content/Movies/Hindi/sultan.png" loading="lazy" alt="sultan" /></a></div>
+              <div class="film-box"><a href="/url/super30"><img src="content/Movies/Hindi/super30.png" loading="lazy" alt="super30" /></a></div>
+              <div class="film-box"><a href="/url/tiger"><img src="content/Movies/Hindi/Tiger.png" loading="lazy" alt="Tiger" /></a></div>
+              <div class="film-box"><a href="/url/uri"><img src="content/Movies/Hindi/Uri.png" loading="lazy" alt="Uri" /></a></div>
+              <div class="film-box"><a href="/url/war"><img src="content/Movies/Hindi/war.png" loading="lazy" alt="war" /></a></div>
+              <div class="film-box"><a href="/url/drish"><img src="content/Movies/Hindi/drish.png" loading="lazy" alt="drishyam" /></a></div>
+            </div>
+            <button class="control-btn go-right" onclick="slideCarousel('hindi-slider', 1)">❯</button>
+          </div>
+        </section>
+
+        <!-- Suspenseful Movies Carousel -->
+        <section class="carousel-section">
+          <h2>Suspenseful Movies</h2>
+          <div class="carousel-wrapper">
+            <button class="control-btn go-left" onclick="slideCarousel('suspense-slider', -1)">❮</button>
+            <div class="film-strip" id="suspense-slider">
+              <div class="film-box"><a href="/url/carry"><img src="content/Movies/Suspense/carry.png" loading="lazy" alt="carry on" /></a></div>
+              <div class="film-box"><a href="/url/case39"><img src="content/Movies/Suspense/case39.png" loading="lazy" alt="case 39" /></a></div>
+              <div class="film-box"><a href="/url/dev"><img src="content/Movies/Suspense/dev.png" loading="lazy" alt="deva" /></a></div>
+              <div class="film-box"><a href="/url/escape"><img src="content/Movies/Suspense/escape.png" loading="lazy" alt="escape room" /></a></div>
+              <div class="film-box"><a href="/url/final"><img src="content/Movies/Suspense/final.png" loading="lazy" alt="final destination" /></a></div>
+              <div class="film-box"><a href="/url/forgo"><img src="content/Movies/Suspense/forgo.png" loading="lazy" alt="forgotten" /></a></div>
+              <div class="film-box"><a href="/url/hung"><img src="content/Movies/Suspense/hung.png" loading="lazy" alt="hunger" /></a></div>
+              <div class="film-box"><a href="/url/kill"><img src="content/Movies/Suspense/kill.png" loading="lazy" alt="the killer" /></a></div>
+              <div class="film-box"><a href="/url/meg"><img src="content/Movies/Suspense/meg.png" loading="lazy" alt="the meg" /></a></div>
+              <div class="film-box"><a href="/url/mirage"><img src="content/Movies/Suspense/mirage.png" loading="lazy" alt="mirage" /></a></div>
+              <div class="film-box"><a href="/url/spli"><img src="content/Movies/Suspense/spli.png" loading="lazy" alt="split" /></a></div>
+              <div class="film-box"><a href="/url/step"><img src="content/Movies/Suspense/step.png" loading="lazy" alt="the stepfather" /></a></div>
+              <div class="film-box"><a href="/url/straw"><img src="content/Movies/Suspense/straw.png" loading="lazy" alt="straw" /></a></div>
+              <div class="film-box"><a href="/url/guilty"><img src="content/Movies/Suspense/guilty.png" loading="lazy" alt="the guilty" /></a></div>
+            </div>
+            <button class="control-btn go-right" onclick="slideCarousel('suspense-slider', 1)">❯</button>
+          </div>
+        </section>
+
+        <!-- Blockbuster Movies Carousel -->
+        <section class="carousel-section">
+          <h2>Blockbuster Movies</h2>
+          <div class="carousel-wrapper">
+            <button class="control-btn go-left" onclick="slideCarousel('blockbuster-slider', -1)">❮</button>
+            <div class="film-strip" id="blockbuster-slider">
+              <div class="film-box"><a href="/url/animal"><img src="content/Movies/Blockbuster/animal.png" loading="lazy"/></a></div>
+              <div class="film-box"><a href="/url/dont"><img src="content/Movies/Blockbuster/dont.png" loading="lazy" alt="dont look up" /></a></div>
+              <div class="film-box"><a href="/url/gray"><img src="content/Movies/Blockbuster/gray.png" loading="lazy" alt="the gray man" /></a></div>
+              <div class="film-box"><a href="/url/kabir"><img src="content/Movies/Blockbuster/kabir.png" loading="lazy" alt="kabir singh" /></a></div>
+              <div class="film-box"><a href="/url/juman"><img src="content/Movies/Blockbuster/juman.png" loading="lazy" alt="jumanji" /></a></div>
+              <div class="film-box"><a href="/url/mission"><img src="content/Movies/Blockbuster/mission.png" loading="lazy" alt="mission impossible" /></a></div>
+              <div class="film-box"><a href="/url/red"><img src="content/Movies/Blockbuster/red.png" loading="lazy" alt="red notice" /></a></div>
+              <div class="film-box"><a href="/url/enola"><img src="content/Movies/Blockbuster/enola.png" loading="lazy" alt="enola holmes" /></a></div>
+              <div class="film-box"><a href="/url/retr"><img src="content/Movies/Blockbuster/retr.png" loading="lazy" alt="retro" /></a></div>
+              <div class="film-box"><a href="/url/unca"><img src="content/Movies/Blockbuster/unca.png" loading="lazy" alt="uncharted" /></a></div>
+              <div class="film-box"><a href="/url/vani"><img src="content/Movies/Blockbuster/vani.png" loading="lazy" alt="vanilla sky" /></a></div>
+              <div class="film-box"><a href="/url/world"><img src="content/Movies/Blockbuster/world.png" loading="lazy" alt="world war z" /></a></div>
+              <div class="film-box"><a href="/url/kalki"><img src="content/Movies/Blockbuster/kalki.png" loading="lazy" alt="kalki ad" /></a></div>
+              <div class="film-box"><a href="/url/zinda"><img src="content/Movies/Blockbuster/zinda.png" loading="lazy" alt="zindagi na milegi dobara" /></a></div>
+            </div>
+            <button class="control-btn go-right" onclick="slideCarousel('blockbuster-slider', 1)">❯</button>
+          </div>
+        </section>
+
+        <script src="/javascript/home.js"></script>
+        <script src="/javascript/search.js"></script>
+    </div>
+</body>
+</html>

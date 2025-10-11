@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Sans-Serif;
+    background-color: white;
+  }
+  
+  .signupDark-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .signupDark-box {
+    background-color: #3a3a3a;
+    padding: 40px;
+    border-radius: 15px;
+    display: flex;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    max-width: 900px;
+    width: 90%;
+    gap: 40px;
+  }
+  
+  .signupDark-form-section {
+    flex: 1;
+    color: #fff;
+  }
+  
+  .signupDark-form-section h2 {
+    margin-bottom: 30px;
+    font-size: 32px;
+  }
+  
+  .signupDark-input {
+    display: flex;
+    align-items: center;
+    background: #2c2c2c;
+    border: 1px solid #555;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+  }
+  
+   .signupDark-input i {
+    margin-right: 10px;
+    
+  } 
+  
+  .signupDark-input input {
+    border: none;
+    background: none;
+    outline: none;
+    width: 100%;
+    color: white;
+    font-size: 16px;
+  }
+  
+  .signupDark-checkbox {
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #ccc;
+  }
+  
+  .signupDark-checkbox input {
+    margin-right: 8px;
+  }
+  
+  .signupDark-checkbox a {
+    color: #4a90e2;
+    text-decoration: none;
+  }
+  
+  .signupDark-checkbox a:hover {
+    text-decoration: underline;
+  }
+  
+  .signupDark-btn {
+    background-color: #2979ff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+    margin-left: 230px;
+  }
+  
+  .signupDark-btn:hover {
+    background-color: #1565c0;
+  }
+  
+  .signupDark-image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .signupDark-image-section img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+  
+h2{
+  margin-left: 250px;
+}
+
+
+
+.error-popup {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #e8373a, #a6664f);
+  color: #fff;
+  font-weight: 500;
+  padding: 14px 28px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  font-size: 1rem;
+  z-index: 9999;
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;
+}

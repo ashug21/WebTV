@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription</title>
+    <link rel="stylesheet" href="/css/pricing.css">
+    <link rel="stylesheet" href="/css/home.css">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+<body>
+    <div id="app" style="background-color: black; color: white;">
+        <div id="navbar">
+          <nav class="menu-container">
+            <input type="checkbox" aria-label="Toggle menu" />
+            <span></span>
+            <span></span>
+            <span></span>
+            <a href="/" class="menu-logo">
+              <img src="/logo.jpg" loading="lazy" alt="My Awesome Website" />
+            </a>
+            <div class="menu">
+              <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/movies">Movies</a></li>
+                <li><a href="/shows">TV-Shows</a></li>
+                <li><a href="/new">Subscription</a></li>
+              </ul>
+      
+              <ul class="flex">
+                <% if (!User) { %>
+                  <li class="mr-6"><a href="/user/signup">Sign-Up</a></li>
+                  <li class="mr-6"><a href="/user/login">Login</a></li>
+                <% } else { %>
+                  <li class="mr-6"><a href="/user/logout">Logout</a></li>
+                <% } %>
+                <li><button id="dark" onclick="toggleDarkMode()">Light Mode</button></li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </div>
+      
+        <br>
+        <h1 id="head" class="priceHeader">Choose the plan that's right for you</h1>
+        <!-- <p class="priceSubHeader">Select one of your favorite package and get the facilities. Monthly & Yearlly</p> -->
+         <br><br>
+        <div class="planSection">
+            <div class="planCard">
+                <h2 class="planTitle">Basic.</h2>
+                <p class="planPrice">&#8377;199/-</p>
+                <br>
+                <hr>
+                <p class="custom">Video and Sound Quality</p>
+                <p class="custom2"> Good</p>
+                <hr>
+                <p class="custom">Resolution</p>
+                <p class="custom2"> 720p (HD)</p>
+                <hr>
+                <p class="custom">Supported Devices</p>
+                <p class="custom2"> Mobile phone , tablet</p>
+                <hr>
+                <p class="custom">Devices can watch at the same time</p>
+                <p class="custom2">1</p>
+                <hr>
+                <p class="custom">Download devices</p>
+                <p class="custom2">1</p>
+                
+            </div>
+            <div class="planCard">
+                <h2 class="planTitle">Standard.</h2>
+                <p class="planPrice">&#8377;249/-</p>
+                <br>
+                <hr>
+                <p class="custom">Video and Sound Quality</p>
+                <p class="custom2"> Great</p>
+                <hr>
+                <p class="custom">Resolution</p>
+                <p class="custom2"> 1080p (FULL HD)</p>
+                <hr>
+                <p class="custom">Supported Devices</p>
+                <p class="custom2"> Mobile phone , tablet, TV, Computer</p>
+                <hr>
+                <p class="custom">Devices can watch at the same time</p>
+                <p class="custom2">2</p>
+                <hr>
+                <p class="custom">Download devices</p>
+                <p class="custom2">2</p>
+            </div>
+            <div class="planCard">
+                <h2 class="planTitle">Premium.</h2>
+                <p class="planPrice">&#8377;499/-</p>
+                <br>
+                <hr>
+                <p class="custom">Video and Sound Quality</p>
+                <p class="custom2"> Best</p>
+                <hr>
+                <p class="custom">Resolution</p>
+                <p class="custom2">4K (Ultra HD) + HDR</p>
+                <hr>
+                <p class="custom">Supported Devices</p>
+                <p class="custom2"> Mobile phone , tablet, TV, Computer, Console</p>
+                <hr>
+                <p class="custom">Devices can watch at the same time</p>
+                <p class="custom2">5</p>
+                <hr>
+                <p class="custom">Download devices</p>
+                <p class="custom2">4</p>
+            </div>
+        </div>
+    </div>
+    <br><br><br><br><br><br><br><br>
+    <p id="important" class="custom3">
+        HD (720p), Full HD (1080p), Ultra HD (4K) and HDR availability subject to your internet service and device capabilities. Not all content is available in all resolutions. See our
+        <a href="/help/termsofuse">Terms of Use </a>
+        for more details.
+
+        Only people who live with you may use your account. Watch on 5 different devices at the same time with Premium, 2 with Standard, and 1 with Basic.
+        Live events are included with any WebTV plan and contain ads.
+    </p>
+
+    <script>
+      let darkMode = true; // start in light mode
+      let btn = document.getElementById("dark");
+      let body = document.querySelector("body");
+      let heading = document.getElementById("head");
+      let desc = document.getElementById("important");
+
+      function toggleDarkMode() {
+      darkMode = !darkMode;
+
+      if (darkMode) {
+         // Dark mode ON
+         btn.innerText = "Light Mode";
+        document.body.style.backgroundColor = 'black';
+        document.body.style.color = 'white';
+        heading.style.color = "white";
+        desc.style.color = "white";
+         } else {
+       // Light mode ON
+       btn.innerText = "Dark Mode";
+      document.body.style.backgroundColor = 'white';
+      document.body.style.color = 'white';
+      heading.style.color = "black";
+      desc.style.color = "black";
+            }
+          }
+      </script>
+
+</body>
+</html>

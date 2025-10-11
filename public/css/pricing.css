@@ -1,0 +1,114 @@
+ body {
+    font-family: Sans-Serif;
+    background: black;
+    color: #fff;
+    height: 100vh;
+    margin: 0;
+} 
+.priceContainer {
+    position: relative;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+
+}
+.priceHeader {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+.priceSubHeader {
+    font-size: 1em;
+    color: #2ecc71;
+    margin-bottom: 20px;
+}
+.planSection {
+    display: flex;
+    justify-content: space-around;
+    width: 80%;
+    margin: 0 auto;
+}
+.planCard {
+    background: #0f1a24;
+    padding: 20px;
+    border-radius: 30px;
+    width: 30%;
+    border: 2px solid #2ecc71;
+    height: 600px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.planCard:hover{
+    transform: scale(1.08);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+    z-index: 2;
+    cursor:pointer;
+}
+
+
+.planTitle {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+.planPrice {
+    font-size: 2em;
+    color: #2ecc71;
+    margin-bottom: 20px;
+}
+.planFeature {
+    font-size: 1em;
+    color: #2ecc71;
+    margin: 10px 0;
+    list-style: none;
+}
+.navBar {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    display: flex;
+    gap: 20px;
+}
+.navItem {
+    color: #fff;
+    text-decoration: none;
+}
+.signInBtn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 10px 20px;
+    background: #2ecc71;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.custom {
+    font-family: 'Netflix Sans', sans-serif;
+    font-size: smaller;
+    display: flex;
+    align-items:start;
+}
+
+.custom2{
+    font-family: 'Netflix Sans', sans-serif;
+    font-size: small;
+    margin-top: -5px;
+    display: flex;
+    align-items:start;
+}
+
+.custom3 {
+    font-family: 'Netflix Sans', sans-serif;
+    font-size: small;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+@font-face {
+    font-family: 'Netflix Sans';
+    src: url('NetflixSans-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+  }

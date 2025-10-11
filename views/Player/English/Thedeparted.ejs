@@ -1,0 +1,73 @@
+<!-- <link rel="stylesheet" href="/css/Movie.css">
+<img src="/content/Movies/Banner/Interstellar.png" alt="Random Movie Image" class="background-image"> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Details</title>
+  <link rel="stylesheet" href="/css/Movie.css">
+  <link rel="stylesheet" href="/css/navbar.css">
+</head>
+<body>
+
+  <div id="app" style="background-color: black; color: white;">
+    <div id="navbar">
+      <nav class="menu-container">
+        <input type="checkbox" aria-label="Toggle menu" />
+        <span></span>
+        <span></span>
+        <span></span>
+        <a href="/" class="menu-logo">
+          <img src="/logo.jpg" loading="lazy" alt="My Awesome Website" />
+        </a>
+        <div class="menu">
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/movies">Movies</a></li>
+            <li><a href="/shows">TV-Shows</a></li>
+            <li><a href="/new">Subscription</a></li>
+          </ul>
+          <ul class="flex">
+            <% if (!User) { %>
+              <li class="mr-6"><a href="/user/signup">Sign-Up</a></li>
+              <li class="mr-6"><a href="/user/login">Login</a></li>
+            <% } else { %>
+              <li class="mr-6"><a href="/user/logout">Logout</a></li>
+            <% } %>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+
+<div>
+
+    <iframe width="100%" height="750px" src="https://www.youtube.com/embed/iojhqm0JTW4?si=uIvpgE43sto8tPq-&amp;start=6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+
+    <!-- <div class="video-container">
+        <a href="/url/dune">
+          <img src="/images/backButton.png" class="backButton" alt="Back">
+        </a>
+        <iframe width="100%" height="750px"
+          src="https://www.youtube.com/embed/n9xhJrPXop4?si=RGJQdK2sV-P7OWdG"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div> -->
+  
+   
+  
+
+
+  <script src="/javascript/addtolist.js"></script>
+</body>
+</html>
+
+

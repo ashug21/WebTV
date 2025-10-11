@@ -1,0 +1,40 @@
+<div id="app" style="background-color: black; color: white;">
+  <div id="navbar">
+    <nav class="menu-container">
+      <input type="checkbox" aria-label="Toggle menu" />
+      <span></span>
+      <span></span>
+      <span></span>
+      <a href="/" class="menu-logo">
+        <img src="/logo.jpg" loading="lazy" alt="My Awesome Website" />
+      </a>
+      <div class="menu">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/movies">Movies</a></li>
+          <li><a href="/shows">TV-Shows</a></li>
+          <li><a href="/new">Subscription</a></li>
+        </ul>
+
+        <ul class="flex">
+           <!-- The form -->
+           <form id="Search">
+            <textarea rows="3" cols="3"  id="SearchBar" name="SearchBar" placeholder="Search.."></textarea>
+            <input type="text" class="search-input" placeholder="Search...">
+
+           </form>
+           <button><i class="fas fa-search"></i></button>
+          <% if (!User) { %>
+            <li class="mr-6"><a href="/user/signup">Sign-Up</a></li>
+            <li class="mr-6"><a href="/user/login">Login</a></li>
+          <% } else { %>
+            <li class="mr-6"><a href="/user/logout">Logout</a></li>
+          <% } %>
+          <li><button id="dark" onclick="toggleDarkMode()">Light Mode</button></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</div>
+
+<!-- <script src="/javascript/home.js"></script> -->

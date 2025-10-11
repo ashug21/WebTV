@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shows</title>
+    <link rel="stylesheet" href="/css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+  <%- include('./partials/nav') %>
+        <br>
+
+        <!-- British Dramas Carousel -->
+        <section class="carousel-section">
+          <h2>British Dramas</h2>
+          <div class="carousel-wrapper">
+            <button class="control-btn go-left" onclick="slideCarousel('british-slider', -1)">❮</button>
+            <div class="film-strip" id="british-slider">
+              <div class="film-box"><img src="content/Shows/British/3body.png" loading="lazy" alt="3 body problem" /></div>
+              <div class="film-box"><img src="content/Shows/British/adoles.png" loading="lazy" alt="adolescense" /></div>
+              <div class="film-box"><img src="content/Shows/British/baby.png" loading="lazy" alt="baby reindeer" /></div>
+              <div class="film-box"><img src="content/Shows/British/bodies.png" loading="lazy" alt="bodies" /></div>
+              <div class="film-box"><img src="content/Shows/British/bodyguard.png" loading="lazy"  /></div>
+              <div class="film-box"><img src="content/Shows/British/lock.png" loading="lazy" alt="lockwood&co" /></div>
+              <div class="film-box"><img src="content/Shows/British/peaky.png" loading="lazy" alt="peaky blinders" /></div>
+              <div class="film-box"><img src="content/Shows/British/red.png" loading="lazy" alt="red rose" /></div>
+              <div class="film-box"><img src="content/Shows/British/sex.png" loading="lazy" alt="sex education" /></div>
+              <div class="film-box"><img src="content/Shows/British/supacell.png" loading="lazy" alt="supacell" /></div>
+              <div class="film-box"><img src="content/Shows/British/top.png" loading="lazy" alt="top boy" /></div>
+              <div class="film-box"><img src="content/Shows/British/geek.png" loading="lazy" alt="geek girl" /></div>
+              <div class="film-box"><img src="content/Shows/British/black.png" loading="lazy" alt="black mirror" /></div>
+              <div class="film-box"><img src="content/Shows/British/behind.png" loading="lazy" alt="behind her eyes" /></div>
+            </div>
+            <button class="control-btn go-right" onclick="slideCarousel('british-slider', 1)">❯</button>
+          </div>
+        </section>
+
+        <!-- American Dramas Carousel -->
+        <section class="carousel-section">
+          <h2>American Dramas</h2>
+          <div class="carousel-wrapper">
+            <button class="control-btn go-left" onclick="slideCarousel('american-slider', -1)">❮</button>
+            <div class="film-strip" id="american-slider">
+              <div class="film-box"><img src="content/Shows/American/altered.png" loading="lazy" alt="altered carbon" /></div>
+              <div class="film-box"><img src="content/Shows/American/beef.png" loading="lazy" alt="beef" /></div>
+              <div class="film-box"><img src="content/Shows/American/better.png" loading="lazy" alt="better call saul" /></div>
+              <div class="film-box"><img src="content/Shows/American/breaking.png" loading="lazy" alt="breaking bad" /></div>
+              <div class="film-box"><img src="content/Shows/American/elite.png" loading="lazy" alt="elite" /></div>
+              <div class="film-box"><img src="content/Shows/American/you.png" loading="lazy" alt="you" /></div>
+              <div class="film-box"><img src="content/Shows/American/house.png" loading="lazy" alt="house of cards" /></div>
+              <div class="film-box"><img src="content/Shows/American/mind.png" loading="lazy" alt="mindhunter" /></div>
+              <div class="film-box"><img src="content/Shows/American/ozark.png" loading="lazy"  /></div>
+              <div class="film-box"><img src="content/Shows/American/sandman.png" loading="lazy" alt="sandman" /></div>
+              <div class="film-box"><img src="content/Shows/American/strange.png" loading="lazy" alt="stranger things" /></div>
+              <div class="film-box"><img src="content/Shows/American/wednesday.png" loading="lazy" alt="wednesday" /></div>
+              <div class="film-box"><img src="content/Shows/American/witcher.png" loading="lazy" alt="the witcher" /></div>
+              <div class="film-box"><img src="content/Shows/American/sex.png" loading="lazy" alt="sex/life" /></div>
+            </div>
+            <button class="control-btn go-right" onclick="slideCarousel('american-slider', 1)">❯</button>
+          </div>
+        </section>
+
+        <!-- TV Sci-Fi & Fantasy Carousel -->
+        <section class="carousel-section">
+          <h2>TV Sci-Fi & Fantasy</h2>
+          <div class="carousel-wrapper">
+            <button class="control-btn go-left" onclick="slideCarousel('scifi-slider', -1)">❮</button>
+            <div class="film-strip" id="scifi-slider">
+              <div class="film-box"><img src="content/Shows/Sci-Fi/3per.png" loading="lazy" alt="3%" /></div>
+              <div class="film-box"><img src="content/Shows/Sci-Fi/alice.png" loading="lazy" alt="alice in the borderland" /></div>
+              <div class="film-box"><img src="content/Shows/Sci-Fi/eter.png" loading="lazy" alt="the eternaut" /></div>
+              <div class="film-box"><img src="content/Shows/Sci-Fi/labrea.png" loading="lazy" alt="la brea" /></div>
+              <div class="film-box"><img src="content/Shows/Sci-Fi/mist.png" loading="lazy" alt="the mist" /></div>
+              <div class="film-box"><img src="content/Shows/Sci-Fi/oa.png" loading="lazy" alt="oa" /></div>
+              <div class="film-box"><img src="content/Shows/Sci-Fi/Rag.png" loading="lazy" alt="order Rag" /></div>
+              <div class="film-box"><img src="content/Shows/Sci-Fi/sense.png" loading="lazy" alt="sense " /></div>
+              <div class="film-box"><img src="content/Shows/Sci-Fi/sweet.png" loading="lazy" alt="sweet tooth" /></div>
+              <div class="film-box"><img src="content/Shows/Sci-Fi/trav.png" loading="lazy" alt="traveler" /></div>
+              <div class="film-box"><img src="content/Shows/Sci-Fi/vwars.png" loading="lazy" alt="vwars" /></div>
+              <div class="film-box"><img src="content/Shows/Sci-Fi/maniac.png" loading="lazy" alt="maniac" /></div>
+              <div class="film-box"><img src="content/Shows/Sci-Fi/rain.png" loading="lazy" alt="the rain" /></div>
+              <div class="film-box"><img src="content/Shows/Sci-Fi/order.png" loading="lazy" alt="order" /></div>
+            </div>
+            <button class="control-btn go-right" onclick="slideCarousel('scifi-slider', 1)">❯</button>
+          </div>
+        </section>
+
+        <!-- Award-Winning European Crime Series Carousel -->
+        <section class="carousel-section">
+          <h2>Award-Winning European Crime Series</h2>
+          <div class="carousel-wrapper">
+            <button class="control-btn go-left" onclick="slideCarousel('european-slider', -1)">❮</button>
+            <div class="film-strip" id="european-slider">
+              <div class="film-box"><img src="content/Shows/European/bara.png" loading="lazy" alt="barracuda queens" /></div>
+              <div class="film-box"><img src="content/Shows/European/bod.png" loading="lazy" alt="bodyguard" /></div>
+              <div class="film-box"><img src="content/Shows/European/cl.png" loading="lazy" alt="clark" /></div>
+              <div class="film-box"><img src="content/Shows/European/dark.png" loading="lazy" alt="dark" /></div>
+              <div class="film-box"><img src="content/Shows/European/dea.png" loading="lazy" alt="dear child" /></div>
+              <div class="film-box"><img src="content/Shows/European/gen.png" loading="lazy" alt="the gentlemen" /></div>
+              <div class="film-box"><img src="content/Shows/European/lup.png" loading="lazy" alt="lupin" /></div>
+              <div class="film-box"><img src="content/Shows/European/mar.png" loading="lazy" alt="marcella" /></div>
+              <div class="film-box"><img src="content/Shows/European/peak.png" loading="lazy" /></div>
+              <div class="film-box"><img src="content/Shows/European/snabba.png" loading="lazy" alt="Snabba Cash" /></div>
+              <div class="film-box"><img src="content/Shows/European/top.png" loading="lazy" /></div>
+              <div class="film-box"><img src="content/Shows/European/giri.png" loading="lazy" alt="giri/haja" /></div>
+              <div class="film-box"><img src="content/Shows/European/sta.png" loading="lazy" alt="the staircase" /></div>
+              <div class="film-box"><img src="content/Shows/European/rain.png" loading="lazy" /></div>
+            </div>
+            <button class="control-btn go-right" onclick="slideCarousel('european-slider', 1)">❯</button>
+          </div>
+        </section>
+
+        <!-- Binge-Worthy TV Dramas Carousel -->
+        <section class="carousel-section">
+          <h2>Binge-Worthy TV Dramas</h2>
+          <div class="carousel-wrapper">
+            <button class="control-btn go-left" onclick="slideCarousel('binge-slider', -1)">❮</button>
+            <div class="film-strip" id="binge-slider">
+              <div class="film-box"><img src="content/Shows/binge/cal.png" loading="lazy" /></div>
+              <div class="film-box"><img src="content/Shows/binge/13why.png" loading="lazy" alt="13 reasons why" /></div>
+              <div class="film-box"><img src="content/Shows/binge/cass.png" loading="lazy" alt="cassandra" /></div>
+              <div class="film-box"><img src="content/Shows/binge/dead.png" loading="lazy" alt="the walking dead" /></div>
+              <div class="film-box"><img src="content/Shows/binge/dep.png" loading="lazy" alt="dept.Q" /></div>
+              <div class="film-box"><img src="content/Shows/binge/dex.png" loading="lazy" alt="dexter" /></div>
+              <div class="film-box"><img src="content/Shows/binge/mad.png" loading="lazy" alt="mad unicorn" /></div>
+              <div class="film-box"><img src="content/Shows/binge/gentle.png" loading="lazy" /></div>
+              <div class="film-box"><img src="content/Shows/binge/mind.png" loading="lazy" /></div>
+              <div class="film-box"><img src="content/Shows/binge/narcos.png" loading="lazy" alt="narcos" /></div>
+              <div class="film-box"><img src="content/Shows/binge/oz.png" loading="lazy" alt="oz" /></div>
+              <div class="film-box"><img src="content/Shows/binge/rana.png" loading="lazy" alt="rana naidu" /></div>
+              <div class="film-box"><img src="content/Shows/binge/sinn.png" loading="lazy" alt="the sinner" /></div>
+              <div class="film-box"><img src="content/Shows/binge/vik.png" loading="lazy" alt="vikings" /></div>
+            </div>
+            <button class="control-btn go-right" onclick="slideCarousel('binge-slider', 1)">❯</button>
+          </div>
+        </section>
+
+        <script src="/javascript/home.js"></script>
+        <script src="/javascript/search.js"></script>
+    </div>
+</body>
+</html>

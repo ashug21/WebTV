@@ -1,0 +1,25 @@
+.heading11{
+    display: flex;
+    align-items: start;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.parag{
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.list11{
+    margin-left: 40px;
+    margin-right: 40px;
+}  
+
+.custom3{
+    display: flex;
+    align-items: start;
+    margin-left: 80px;
+}
+
+
+

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login</title>
+  <link rel="stylesheet" href="/css/login.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> 
+  <link rel="stylesheet" href="/css/home.css">
+  <style>
+    
+    #loader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.6);
+      display: none; 
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+    #loader img {
+      width: 120px;
+    }
+  </style>
+</head>
+<body>
+
+  <%- include('./partials/nav2') %>
+
+  <div class="signupDark-container">
+    <div class="signupDark-box">
+      <div class="signupDark-form-section">
+        <h2>Login</h2>
+        <br>
+        <form id="loginForm" action="/user/login" method="post">
+          <div class="signupDark-input">
+            <i class="fas fa-envelope"></i>
+            <input type="email" name="Email" placeholder="Your Email" required>
+          </div>
+          <br>
+          <div class="signupDark-input">
+            <i class="fas fa-lock"></i>
+            <input type="password" name="Password" placeholder="Password" required>
+          </div>
+          <button type="submit" class="signupDark-btn">Submit</button>
+        </form>
+      </div>
+      <div class="signupDark-image-section">
+        <img src="/logo.jpg" alt="WebTV Logo" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Loader -->
+  <div id="loader">
+    <img src="/netflix_spinner.gif" alt="Loading...">
+  </div>
+
+  <script src="/javascript/darkWhite.js"></script>
+  <script>
+    const loginForm = document.getElementById("loginForm");
+    const loader = document.getElementById("loader");
+
+    loginForm.addEventListener("submit", () => {
+      loader.style.display = "flex"; 
+    });
+  </script>
+</body>
+</html>

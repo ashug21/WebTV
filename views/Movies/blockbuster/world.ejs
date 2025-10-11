@@ -1,0 +1,78 @@
+<!-- <link rel="stylesheet" href="/css/Movie.css">
+<img src="/content/Movies/Banner/Interstellar.png" alt="Random Movie Image" class="background-image"> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Details</title>
+  <link rel="stylesheet" href="/css/Movie.css">
+  <link rel="stylesheet" href="/css/navbar.css">
+</head>
+<body>
+
+  <div id="app" style="background-color: black; color: white;">
+    <div id="navbar">
+      <nav class="menu-container">
+        <input type="checkbox" aria-label="Toggle menu" />
+        <span></span>
+        <span></span>
+        <span></span>
+        <a href="/" class="menu-logo">
+          <img src="/logo.jpg" loading="lazy" alt="My Awesome Website" />
+        </a>
+        <div class="menu">
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/movies">Movies</a></li>
+            <li><a href="/shows">TV-Shows</a></li>
+            <li><a href="/new">Subscription</a></li>
+          </ul>
+          <ul class="flex">
+            <% if (!User) { %>
+              <li class="mr-6"><a href="/user/signup">Sign-Up</a></li>
+              <li class="mr-6"><a href="/user/login">Login</a></li>
+            <% } else { %>
+              <li class="mr-6"><a href="/user/logout">Logout</a></li>
+            <% } %>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+
+
+  <div class="movie-container">
+    <div class="movie-poster">
+        <img src="/content/Movies/blockbuster/world.png" alt="Random Movie Image" class="background-image">
+    </div>
+    <div class="movie-info">
+      <h1>World War Z</h1>
+      <p class="rating"> IMDb 7.0 •  1h 56m •  2013 •  U/A 16+</p>
+      <p class="description">Former UN investigator Gerry Lane is called back into service when a sudden global zombie pandemic threatens to wipe out humanity. Traveling across the world, he races against time to find the source of the outbreak and a way to stop it.</p>
+      <div class="genres">action • horror • sci-fi • thriller</div>
+      <div class="buttons">
+        <% if (!User) { %>
+          <a href="/user/signup" class="play-link">
+            <button class="play-btn">Play</button>
+          </a>
+          <% } else { %>
+            <a href="/player/World" class="play-link">
+
+              <button class="play-btn">Play</button>
+            </a>
+        <% } %>
+        <button class="add-btn">+ Add to List</button>
+      </div>
+      <p class="prime-info">Included with WebTV</p>
+    </div>
+  </div>
+   <!-- Hidden loader -->
+   <div id="loading" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:black;z-index:9999;justify-content:center;align-items:center;">
+    <img src="/netflix_spinner.gif" alt="Loading..." />
+  </div>
+
+  <script src="/javascript/loading.js"></script>
+</body>
+</html>
