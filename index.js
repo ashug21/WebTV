@@ -1,83 +1,62 @@
-const cluster = require("node:cluster");  // used cluster to distribute loads on Cpu's.
-const os = require("os");
+const path = require("path");
+const express = require("express");
+const mongoose = require("mongoose");
+const cookieParser = require("cookie-parser");
+const fs = require("fs");
 
-const totalCpU = os.cpus().length;
-if(cluster.isPrimary){
+const app = express();
+const PORT = 4000; // Your fixed port
 
-  for(let i = 0 ; i < totalCpU ; i++){
-      cluster.fork();
-  }
-}
-else{
-  const path = require("path");
-  const express = require("express");
-  const mongoose = require("mongoose");
-  const cookiePaser = require("cookie-parser");
-  const {connectToMongoDB} = require('./connect');
-  const app = express();
-  const PORT = 4000;
-  const fs = require("fs");
+// === MongoDB Connection ===
+mongoose
+  .connect("mongodb+srv://ashmeetsinghkalsi2003:Ashu2003@itemcluster.eokqhi1.mongodb.net/Users?retryWrites=true&w=majority")
+  .then(() => console.log("MongoDB Atlas connected"))
+  .catch((err) => console.log("MongoDB connection error:", err));
 
-  const User = require("./models/user");
+// === Import Models & Middleware ===
+const User = require("./models/user");
+const { checkForAuthenticationCookie } = require("./middlewares/authentication");
 
-
-
-
+// === Import Routes ===
 const mainRoutes = require("./routes/Main");
 const userRoutes = require("./routes/User");
 const movieRoutes = require("./routes/movies");
 const seriesRoutes = require("./routes/series");
 const helpRoutes = require("./routes/help");
-const playerRoutes = require("./routes/player")
+const playerRoutes = require("./routes/player");
 
-
-const {checkForAuthenticationCookie,} = require("./middlewares/authentication");
-
-
-
-connectToMongoDB('mongodb://127.0.0.1:27017/WebTV').then(() => 
-console.log("MongoDB connected"));
-
+// === Express Setup ===
 app.use(express.static(path.join(__dirname, "public")));
-app.use(express.static('public'));
+app.use(express.static("public"));
+app.use("/content", express.static("content"));
 
-app.use('/content', express.static('content'));
-
-app.set("view engine" , "ejs");
-app.set("views" , path.resolve("./views"));
-
+app.set("view engine", "ejs");
+app.set("views", path.resolve("./views"));
 
 app.use(express.json());
-app.use(express.urlencoded({extended : false}));
-app.use(cookiePaser());
+app.use(express.urlencoded({ extended: false }));
+app.use(cookieParser());
 app.use(checkForAuthenticationCookie("token"));
+
 app.use((req, res, next) => {
   res.locals.User = req.user;
   next();
 });
 
-
+// === Routes ===
 app.get("/", (req, res) => {
-  res.render("home",{ User: req.user });
-
-});
-
-const log = `${Date.now()}: New Request Recieved \n`;
-fs.appendFile('log.txt' , log , (err,data)  => {
+  res.render("home", { User: req.user });
 });
 
 
-app.use('/',mainRoutes);
-app.use('/user' , userRoutes);
-app.use('/url' , movieRoutes);
-app.use('/show' , seriesRoutes);
-app.use('/help' , helpRoutes);
-app.use('/player' , playerRoutes);
 
+// === Route Mounts ===
+app.use("/", mainRoutes);
+app.use("/user", userRoutes);
+app.use("/url", movieRoutes);
+app.use("/show", seriesRoutes);
+app.use("/help", helpRoutes);
+app.use("/player", playerRoutes);
 
-
-app.listen(PORT , () => 
-console.log(`Port Listening at ${PORT}`));
-
-
-}
+// === Server Start ===
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
